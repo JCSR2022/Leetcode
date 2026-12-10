@@ -6,7 +6,7 @@ class Solution:
 
         for old,new in operations:
             indx = hashMap[old]
-            hashMap[old] = -1
+            del hashMap[old]
             hashMap[new] = indx
 
         for num,indx in hashMap.items():

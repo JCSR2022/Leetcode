@@ -10,7 +10,6 @@ class Solution:
             hashMap[new] = indx
 
         for num,indx in hashMap.items():
-            if indx>=0:
-                nums[indx] = num
+            nums[indx] = num
         
         return nums
